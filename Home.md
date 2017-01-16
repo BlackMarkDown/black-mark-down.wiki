@@ -84,3 +84,11 @@
   - 어디에 올라갈 글인지 (Destination)
 3. 주기적으로 상태를 저장
 4. Post를 누르면 Destination에 글 덮어쓰기.
+
+## 약속(컨벤션)
+
+* DynamoDB
+  - PascalCase
+    - 테이블, 속성
+  - camelCase
+    - 값
