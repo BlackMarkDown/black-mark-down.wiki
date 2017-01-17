@@ -91,9 +91,14 @@
 ### File
 - ID
 - userID
-- public: boolean
+- isPublic: boolean
 - title
-- 
+- markdownFileLocation
+- isEditing: boolean
+- editingData
+  - title
+  - markdownFileLocation
+
 ## 약속(컨벤션)
 
 * DynamoDB
