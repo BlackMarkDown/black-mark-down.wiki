@@ -77,18 +77,27 @@
   - 중간에 브라우저가 종료되도 다시 작성할 수 있도록
 
 #### 글 작성 및 편집 과정
+1. DB File 테이블에 새 File 생성
+  - ```public: false```로
+2. 주기적으로 상태 저장
+  - Editing 항목에 상태 저장
+3. Post를 누르면 기존 상태를 덮어씀
 
-1. DB User 테이블에 EditingFiles에 File 생성
-2. EditingFiles의 File에는 아래의 속성이 있음
-  - 새 글 작성인지 글 수정인지
-  - 어디에 올라갈 글인지 (Destination)
-3. 주기적으로 상태를 저장
-4. Post를 누르면 Destination에 글 덮어쓰기.
+## 테이블 생김새
 
+### User
+- ID
+
+### File
+- ID
+- userID
+- public: boolean
+- title
+- 
 ## 약속(컨벤션)
 
 * DynamoDB
   - PascalCase
-    - 테이블, 속성
+    - 테이블
   - camelCase
-    - 값
+    - 속성, 값 모두
