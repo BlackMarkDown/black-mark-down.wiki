@@ -92,11 +92,11 @@
 - ID
 - userID
 - isPublic: boolean
-- title
+- filename
 - markdownFileLocation
 - isEditing: boolean
 - editingData
-  - title
+  - filename
   - markdownFileLocation
 
 ## 약속(컨벤션)
