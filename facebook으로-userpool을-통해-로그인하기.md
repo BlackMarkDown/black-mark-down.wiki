@@ -1,9 +1,13 @@
+### 일반 유저
+1. username + password 조합으로 회원가입
+2. 이용
+
 ### facebook으로 회원가입하기
 1. facebook으로 로그인을 먼저 함
 2. username을 만들라고 함.
 3. uuid로 random password를 만들고 dynamodb에 저장
 4. username + random password 으로 UserPool 회원가입
-5. 실패하면 2번부터 다시 시작
+5. 이미 그런 username이 있다던가 등으로 실패하면 2번부터 다시 시작
 
 ### facebook으로 로그인하기
 1. facebook으로 로그인 함
