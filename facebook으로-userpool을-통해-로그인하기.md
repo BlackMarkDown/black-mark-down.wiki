@@ -5,7 +5,7 @@
 ### facebook으로 회원가입하기
 1. facebook으로 로그인을 먼저 함
 2. username을 만들라고 함.
-3. uuid로 random password를 만들고 dynamodb에 저장
+3. uuid로 random password를 만들고, dynamodb에 해당 facebook user만 접근 가능한 record를 만들어서 username, random password를 저장
 4. username + random password 으로 UserPool 회원가입
 5. 이미 그런 username이 있다던가 등으로 실패하면 2번부터 다시 시작
 
