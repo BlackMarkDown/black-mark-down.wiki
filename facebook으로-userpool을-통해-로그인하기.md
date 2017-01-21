@@ -1,3 +1,6 @@
+## 얻으려고 하는 것
+Unique username for everyone even if they logged in with 3rd party, like Facebook.
+
 ### 일반 유저
 1. username + password 조합으로 회원가입
 2. 이용
