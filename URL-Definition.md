@@ -1,5 +1,7 @@
 ### default
-```host/username/filePath```
+
+`host/username/filePath`
 
 ### image
-```host/username/image/imageFilename```
+
+`host/username/image/imageFilename`
